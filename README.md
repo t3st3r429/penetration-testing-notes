@@ -2,7 +2,7 @@
 
 This notebook was built to help someone crush their OSCP exam, but it turned into so much more than that. It's packed with pentesting knowledge that goes way beyond the certification 
 
-## Amazing OSCP Write-Ups and Other Notebooks
+## COOL WRITEUPS AND Amazing OSCP RESOURCES
 
 * [https://falconspy.medium.com/oscp-developing-a-methodology-32f4ab471fd6](https://falconspy.medium.com/oscp-developing-a-methodology-32f4ab471fd6)
 * [https://scund00r.com/all/oscp/2018/02/25/passing-oscp.html](https://scund00r.com/all/oscp/2018/02/25/passing-oscp.html)
