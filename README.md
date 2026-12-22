@@ -36,7 +36,7 @@ A+, Network+, Security+, PenTest+, CySA+ (Optional — I don't think these are n
 
 * [Ethical Hacking with Metasploit: Exploit & Post Exploit](https://www.udemy.com/course/ethical-hacking-with-metasploit-exploit-post-exploit/)
 * [Open-Source Intelligence (OSINT) Fundamentals](https://www.udemy.com/course/osint-fundamentals/)
-* [PortSwigger Academy](https://portswigger.net/web-security/dashboard) - Burpsuite (awesome for the real world)
+* [PortSwigger Academy](https://portswigger.net/web-security/dashboard) 
 
 ## Python cheatsheet
 
